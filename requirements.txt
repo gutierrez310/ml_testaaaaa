@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+huggingface_hub
+joblib
+scikit-learn
+numpy
+fastapi
